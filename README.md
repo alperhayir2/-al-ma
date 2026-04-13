@@ -2,7 +2,7 @@
 
 ## Overview
 
-**-al-ma** is a freshly created, empty GitHub repository owned by [alperhayir2](https://github.com/alperhayir2). At the time of writing, the repository contains no source code, configuration files, dependencies, or build tooling — only this README.
+**-al-ma** is a new repository owned by [alperhayir2](https://github.com/alperhayir2). This is a new repository that currently contains no source code, configuration files, dependencies, or build tooling — only this README.
 
 ## Repository Structure
 
